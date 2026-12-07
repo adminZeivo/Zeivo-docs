@@ -1,37 +1,46 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Manual de uso de zeivo — instrucciones para quien escribe
 
-# Documentation project instructions
+Sitio de documentación en [Mintlify](https://mintlify.com): páginas `.mdx` con frontmatter YAML, y la
+configuración (colores, fuentes, navegación) en `docs.json`. Se publica solo al llegar a `main`.
 
-## About this project
+## El plan
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+El índice completo del manual —qué guías hay, para quién y con qué prioridad— vive en el repo de la
+app: `adminZeivo/zeivo-app`, archivo `docs/manual-de-uso.md`. Cada guía nueva sale de ahí; si cambia
+el plan, se cambia allá.
 
-## Terminology
+## Cómo se escribe
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- **Una guía = una tarea**, paso a paso. Título con verbo cuando se pueda («Crear un expediente
+  desde un correo»), en mayúscula solo la primera palabra.
+- **Tú, en español neutro.** Nada de voseo ni de «usted». Una idea por oración.
+- **Los nombres de la pantalla, en negrita y tal cual aparecen**: **Inicio**, **Bandeja**,
+  **Expedientes**, **Partes**, **Informes**, **Ajustes**, **Crear**. Se sacan de
+  `dictionaries/es.json` de la app, no de memoria.
+- **Roles**: Administrador, Manager, Team Leader, Agente, Colaborador. «Agente» es el rol que en el
+  código se llama `PARALEGAL`.
+- **Nunca afirmar algo sin comprobarlo en el código de la app.** Un manual que promete lo que la app
+  no hace es peor que no tener manual.
 
-## Style preferences
+## Capturas
 
-{/* Add any project-specific style rules below */}
+- Solo de la organización de prueba, con **datos inventados**. El manual es público: ningún nombre,
+  DNI, correo o número de autos real.
+- Van en `images/<sección>/` y se citan con texto alternativo.
 
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+## Qué no se documenta
 
-## Content boundaries
+- Roles y permisos configurables (`/admin/roles`): todavía no deciden los permisos.
+- Entrar con Google o Microsoft: hoy no funciona.
+- DEHú / LexNET: no están integrados.
+- Pantallas internas de zeivo.
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+## Cómo se publica
+
+Rama + PR, nunca directo a `main`. Para previsualizar: `npx mint dev` (en http://localhost:3000).
+Antes de abrir el PR: `npx mint broken-links`.
+
+## Fuentes
+
+`fonts/` trae Space Grotesk y Hanken Grotesk, las mismas de la app, con sus licencias OFL al lado:
+redistribuirlas sin la licencia es incumplirla.
