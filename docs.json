@@ -34,7 +34,21 @@
             "group": "Primeros pasos",
             "pages": [
               "index",
+              "primeros-pasos/aceptar-invitacion",
+              "primeros-pasos/recuperar-contrasena",
               "primeros-pasos/conoce-zeivo"
+            ]
+          },
+          {
+            "group": "Inicio",
+            "pages": [
+              "inicio"
+            ]
+          },
+          {
+            "group": "Ayuda",
+            "pages": [
+              "ayuda/soporte"
             ]
           }
         ]
