@@ -1,0 +1,58 @@
+---
+title: "Conectar el correo y los buzones"
+description: "Conecta Microsoft 365, añade las casillas que recibe zeivo y elige desde cuál se escribe."
+---
+
+zeivo lee y envía el correo de tu organización por Microsoft 365. Primero conectas tu Microsoft 365. Después añades cada casilla como un buzón y eliges a qué equipo va lo que entra.
+
+## Conectar Microsoft 365
+
+Lo hace un Administrador, con una cuenta que sea administradora de Microsoft 365.
+
+1. Ve a **Ajustes** y haz clic en **Buzones**.
+2. Haz clic en **Conectar Microsoft 365**.
+3. Entra con la cuenta de Microsoft y acepta los permisos.
+
+<Note>
+  El permiso de Microsoft alcanza a todas las casillas de tu dominio. Para limitarlo a algunas, un administrador de Microsoft tiene que aplicar una directiva de acceso de Exchange.
+</Note>
+
+## Añadir un buzón
+
+1. En **Buzones**, haz clic en **Añadir buzón**.
+2. En **Datos de la casilla**, escribe el **Nombre** y la **Dirección**. Tiene que ser una casilla de Microsoft 365.
+3. Elige **Para qué es**: **Correo general** o **Notificaciones judiciales**.
+4. Si quieres, escribe una **Firma**.
+5. Haz clic en **Crear buzón**.
+6. En **Conexión con Microsoft**, haz clic en **Conectar con Microsoft**. zeivo envía un correo de prueba para comprobar la casilla.
+7. En **Correo**, elige el **Equipo** que trabaja lo que entra por esta casilla.
+8. Activa **Recibe correo**.
+
+<Frame>
+  <img src="/images/configuracion/buzon.jpg" alt="Panel Nuevo buzón con Datos de la casilla, Conexión con Microsoft y Correo" />
+</Frame>
+
+## Elegir el remitente principal
+
+El remitente principal es la casilla desde la que zeivo envía los avisos y los correos de las automatizaciones. Solo puede haber uno.
+
+En el panel del buzón, activa **Remitente principal**. Solo un Administrador puede cambiarlo.
+
+## Revisar que el correo entra
+
+La lista de **Buzones** muestra el estado de cada casilla.
+
+<Frame>
+  <img src="/images/configuracion/buzones.jpg" alt="Lista de buzones con las columnas Buzón, Equipo, Recibe correo y Estado" />
+</Frame>
+
+- **Al día**: el correo entra bien.
+- **Todavía sin sincronizar**: aún no ha leído el correo.
+- **Sin conexión con Microsoft**: falta conectar la casilla.
+- **Error al sincronizar**: abre el buzón para ver el motivo.
+
+Si un buzón avisa de que el correo nuevo no entra solo, aparece únicamente al sincronizar a mano. Revisa el motivo que muestra y haz clic en **Sincronizar ahora**.
+
+<Tip>
+  **Ver registro** muestra cada lectura del correo, con su resultado.
+</Tip>

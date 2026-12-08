@@ -76,6 +76,21 @@
             ]
           },
           {
+            "group": "Configuración",
+            "pages": [
+              "configuracion/puesta-en-marcha",
+              "configuracion/empresa",
+              "configuracion/equipos",
+              "configuracion/usuarios",
+              "configuracion/tipos-estados-numeracion",
+              "configuracion/correo-y-buzones",
+              "configuracion/plantillas",
+              "configuracion/slas-y-plazos",
+              "configuracion/calendario-laboral",
+              "configuracion/importar"
+            ]
+          },
+          {
             "group": "Ayuda",
             "pages": [
               "ayuda/soporte"

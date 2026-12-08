@@ -1,0 +1,59 @@
+---
+title: "Plantillas de escritos y correos"
+description: "Sube tus escritos de Word con variables, prepara plantillas de correo y añade la cabecera y el pie de tu organización."
+---
+
+Una plantilla es un escrito o un correo con huecos. Al usarla desde un expediente, zeivo rellena los huecos con los datos de ese expediente.
+
+## Preparar el escrito en Word
+
+En el .docx, escribe cada dato como una variable entre llaves dobles, por ejemplo `{{cliente.nombre}}`. Respeta los puntos.
+
+- El formato (negrita, tamaño, color) se pone sobre la variable y se aplica al dato.
+- Para un dato que no está en el expediente, escribe `{{completar.}}` y su nombre, como `{{completar.importe_de_costas}}`. Al generar el escrito, zeivo lo pide en la vista previa.
+- Para la rúbrica o el sello, escribe `{{rubrica.imagen}}` o `{{rubrica.sello}}`.
+
+<Frame>
+  <img src="/images/configuracion/guia-variables.jpg" alt="Guía de variables con los pasos para escribir variables y los formatos admitidos" />
+</Frame>
+
+En **Plantillas**, el botón **Guía de variables** muestra todas las variables disponibles.
+
+## Subir una plantilla de escrito
+
+1. Ve a **Ajustes** y haz clic en **Plantillas**.
+2. En la pestaña **Documentos**, haz clic en **Subir plantilla**.
+3. Elige el archivo. Puede pesar hasta 4 MB.
+4. Revisa el nombre y haz clic en **Subir**.
+5. Abre la plantilla y revisa las **Variables detectadas**. zeivo avisa de las que no reconoce.
+6. Elige en qué **Tipos de expediente** se ofrece. Sin selección, en todos.
+7. En **Probar la generación**, elige un expediente y haz clic en **Generar documento de prueba**.
+8. Haz clic en **Guardar**.
+
+<Frame>
+  <img src="/images/configuracion/plantilla.jpg" alt="Panel Plantilla de documento con las variables detectadas y la prueba de generación" />
+</Frame>
+
+<Note>
+  Solo los .docx admiten variables. Un PDF se adjunta tal cual, sin rellenar.
+</Note>
+
+Para cambiar el archivo, haz clic en **Sustituir archivo**. Las cinco versiones anteriores se guardan en **Versiones anteriores**, y puedes volver a una con **Restaurar**.
+
+## Crear una plantilla de correo
+
+1. En **Plantillas**, ve a la pestaña **Correos**.
+2. Haz clic en **Nueva plantilla**.
+3. Escribe el **Nombre**, el **Asunto** y el **Mensaje**. Puedes usar las mismas variables.
+4. Elige en qué tipos de expediente se ofrece.
+5. Revisa el resultado con **Vista previa con un expediente** y guarda.
+
+## Cabecera y pie
+
+En la pestaña **Cabecera y pie**, sube el logo (PNG o JPEG, hasta 1 MB) y completa los datos que salen arriba y abajo de cada escrito. Solo un Administrador puede cambiarlos.
+
+Para que una plantilla los lleve, activa **Añadir cabecera y pie** en esa plantilla.
+
+<Tip>
+  ¿Ya tienes la plantilla? [Genera un escrito con ella](/trabajo-diario/generar-un-escrito).
+</Tip>

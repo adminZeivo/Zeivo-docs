@@ -1,0 +1,55 @@
+---
+title: "SLAs y plazos"
+description: "Define los tiempos de respuesta de tu equipo, los plazos de cada tipo de notificación y el horario laboral."
+---
+
+zeivo lleva dos relojes distintos:
+
+- El **SLA** mide cuánto tarda tu equipo en atender un expediente.
+- El **vencimiento** es el plazo legal que nace de una notificación.
+
+Los dos se configuran en **Ajustes** › **SLAs y plazos**. Solo un Administrador puede cambiarlos.
+
+## Crear un SLA
+
+1. Ve a **Ajustes** y haz clic en **SLAs y plazos**.
+2. En la pestaña **SLAs**, haz clic en **Nuevo SLA**.
+3. Escribe el **Nombre**.
+4. En **Se aplica a**, elige los tipos de expediente y los equipos. Sin selección, se aplica a todos.
+5. En **Objetivo**, escribe el tiempo en horas o en días.
+6. Elige **Cómo se cuenta**:
+   - **Horario laboral del equipo**: solo las horas de trabajo del equipo.
+   - **Tiempo natural**: todas las horas y todos los días.
+   - **Días hábiles procesales**: sin fines de semana ni festivos.
+7. Haz clic en **Guardar**.
+
+<Frame>
+  <img src="/images/configuracion/nuevo-sla.jpg" alt="Panel Nuevo SLA con Nombre, Se aplica a, Objetivo y Cómo se cuenta" />
+</Frame>
+
+Se aplica el primer SLA que coincide, de arriba abajo. El SLA **Predeterminado** va siempre al final y se aplica cuando ningún otro coincide.
+
+## Avisar si un SLA vence
+
+En **Escalado**, haz clic en **Añadir nivel**. Para cada nivel, elige:
+
+- **Cuándo**: al 50 %, al 75 % o al 90 % del plazo, al vencer o después de vencer.
+- **A quién avisa**: el agente asignado o el Team Leader del equipo, todas las personas con un rol, o emails sueltos.
+
+Puedes añadir hasta 4 niveles.
+
+<Note>
+  Los avisos salen del [remitente principal](/configuracion/correo-y-buzones). Se comprueban una vez al día, así que un aviso puede llegar hasta 24 h después del momento indicado.
+</Note>
+
+## Plazos de las notificaciones
+
+En la pestaña **Tipos de notificación** eliges qué tipos de notificación generan un vencimiento y en cuántos días hábiles. Para crear uno nuevo, haz clic en **Añadir tipo**.
+
+Cuando alguien [marca una notificación](/bandeja/marcar-notificacion), zeivo calcula el vencimiento con estos días y con tu [calendario laboral](/configuracion/calendario-laboral).
+
+## Horario laboral
+
+En la pestaña **Horario laboral**, haz clic en **Nuevo horario**. Elige el equipo, sus días laborables y su franja de horas, y haz clic en **Crear horario laboral**. Cada equipo tiene un solo horario.
+
+Un SLA que se cuenta en horario laboral usa el horario de su equipo. Si el equipo no tiene horario, se cuenta en tiempo natural.

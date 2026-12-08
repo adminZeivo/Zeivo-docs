@@ -1,0 +1,43 @@
+---
+title: "Importar expedientes y partes desde Excel"
+description: "Trae tus expedientes y tus partes desde un Excel, revisa qué se va a crear y corrige las filas con error."
+---
+
+Puedes subir un archivo .xlsx o .csv de hasta 50.000 filas. Antes de crear nada, zeivo te muestra qué va a importar y qué filas tienen errores.
+
+<Frame>
+  <img src="/images/configuracion/importacion.jpg" alt="Pantalla Importación con las tarjetas Expedientes y Partes y el historial de importaciones" />
+</Frame>
+
+## Importar expedientes
+
+Cada archivo es de un solo tipo de expediente.
+
+1. Ve a **Ajustes** y haz clic en **Importación**.
+2. Haz clic en **Importar expedientes**.
+3. Elige el **Tipo de expediente**. Si quieres, haz clic en **Descargar plantilla**: trae las columnas de ese tipo.
+4. Elige el archivo y haz clic en **Continuar**.
+5. Revisa cómo se emparejó cada columna con un campo de zeivo. **Estado** y **Equipo** son obligatorios. Lo que no quieras importar, déjalo en **No importar**.
+6. En la **Vista previa**, revisa las filas. Las que tienen error no se importan.
+7. Revisa el resumen y haz clic en **Importar N expedientes**.
+
+Las partes que no existan se crean, y las reglas **Al crear un expediente** se ejecutan para cada uno.
+
+<Note>
+  Mantén la ventana abierta mientras importa. Si la cierras, la importación se detiene y sigue al volver a abrirla desde el **Historial de importaciones**.
+</Note>
+
+## Importar partes
+
+1. En **Importación**, haz clic en **Importar partes**.
+2. Elige el archivo. Lleva una fila por parte y una columna **Tipo** (Persona o Empresa).
+3. Empareja las columnas. El nombre y el email son obligatorios.
+4. Elige qué hacer con las filas que coinciden con una parte que ya existe, por email o NIF:
+   - **Saltar**: no se toca la parte existente.
+   - **Completar vacíos**: solo se rellenan sus campos vacíos.
+   - **Sobrescribir**: los valores del archivo reemplazan a los existentes.
+5. Revisa las filas y haz clic en **Importar N filas**.
+
+## Corregir las filas con error
+
+Al terminar, ves cuántas filas se crearon, se actualizaron, se omitieron o tuvieron error. Haz clic en **Descargar filas con error**, corrígelas en el Excel y vuelve a subirlas.
