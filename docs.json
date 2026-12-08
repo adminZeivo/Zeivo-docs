@@ -46,6 +46,16 @@
             ]
           },
           {
+            "group": "Bandeja",
+            "pages": [
+              "bandeja/leer-la-bandeja",
+              "bandeja/crear-expediente",
+              "bandeja/vincular-a-expediente",
+              "bandeja/marcar-notificacion",
+              "bandeja/responder-y-escribir"
+            ]
+          },
+          {
             "group": "Ayuda",
             "pages": [
               "ayuda/soporte"
