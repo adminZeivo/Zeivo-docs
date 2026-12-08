@@ -56,6 +56,17 @@
             ]
           },
           {
+            "group": "Expedientes",
+            "pages": [
+              "expedientes/alta-a-mano",
+              "expedientes/la-lista",
+              "expedientes/la-ficha",
+              "expedientes/partes",
+              "expedientes/comunicaciones",
+              "expedientes/notificaciones-y-plazos"
+            ]
+          },
+          {
             "group": "Ayuda",
             "pages": [
               "ayuda/soporte"
