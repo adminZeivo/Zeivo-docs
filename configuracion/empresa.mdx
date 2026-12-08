@@ -1,0 +1,31 @@
+---
+title: "Datos de la empresa y zona horaria"
+description: "El nombre, el NIF y el contacto que salen en los documentos, y la zona horaria con la que se calculan las fechas."
+---
+
+Los datos de la empresa salen en los escritos que generas. La zona horaria decide cómo se calculan y se muestran todas las fechas y plazos.
+
+## Paso a paso
+
+1. Ve a **Ajustes** y haz clic en **Empresa**.
+2. Completa **Nombre de la empresa**, **NIF / CIF**, **Dirección**, **Email corporativo**, **Teléfono** y **Web**.
+3. Elige la **Zona horaria**. Por defecto es Europe/Madrid.
+4. Haz clic en **Guardar cambios**.
+
+<Frame>
+  <img src="/images/configuracion/empresa.jpg" alt="Pantalla Empresa con los campos Nombre de la empresa, NIF / CIF, Dirección, Ciudad y Zona horaria" />
+</Frame>
+
+Verás el aviso **Configuración guardada**.
+
+<Note>
+  La **Ciudad** es solo un dato de referencia. Los festivos que cuentan para los plazos se configuran en el [calendario laboral](/configuracion/calendario-laboral).
+</Note>
+
+## Usar estos datos en una plantilla
+
+Al pie de la pantalla tienes las variables que puedes poner en una plantilla: `{{empresa.nombre}}`, `{{empresa.nif}}`, `{{empresa.direccion}}` y `{{empresa.email}}`. [Cómo se usan las variables](/configuracion/plantillas)
+
+<Tip>
+  El logo de los escritos no se sube aquí: va en **Plantillas**, en la pestaña **Cabecera y pie**.
+</Tip>
