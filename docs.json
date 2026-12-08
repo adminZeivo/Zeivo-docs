@@ -67,6 +67,15 @@
             ]
           },
           {
+            "group": "Trabajo diario",
+            "pages": [
+              "trabajo-diario/generar-un-escrito",
+              "trabajo-diario/escrito-en-lote",
+              "trabajo-diario/tareas",
+              "trabajo-diario/buscar-y-crear-parte"
+            ]
+          },
+          {
             "group": "Ayuda",
             "pages": [
               "ayuda/soporte"
