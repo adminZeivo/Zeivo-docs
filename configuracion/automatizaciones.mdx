@@ -1,0 +1,59 @@
+---
+title: "Automatizaciones"
+description: "Crea reglas que asignan, avisan o cambian el estado de los expedientes solas, pruébalas y revisa qué hicieron."
+---
+
+Una regla hace un trabajo repetido por ti: asignar las reclamaciones nuevas, avisar cuando contesta la contraria, crear una tarea antes de que venza un plazo. Cada regla tiene tres partes: cuándo se ejecuta, qué tiene que cumplir el expediente y qué hace.
+
+## Crear una regla
+
+1. Ve a **Ajustes** y haz clic en **Automatizaciones**.
+2. Haz clic en **Nueva regla**.
+3. Escribe el **Nombre** y elige **Cuándo se ejecuta**:
+   - **Al crear un expediente**: a mano, desde un correo o por importación.
+   - **Al actualizar un expediente**: cuando llega un correo, cambia un campo o se sube un documento, por ejemplo.
+   - **Basadas en tiempo**: cada día, mirando cuánto tiempo pasó.
+4. Haz clic en **Crear y editar**.
+5. En **Condiciones**, elige los tipos de expediente y añade las condiciones que tiene que cumplir. Sin condiciones, se aplica a todos los expedientes.
+6. En **Acciones**, haz clic en **Añadir paso** y elige qué hace: cambiar el estado, asignar un agente, enviar un correo, avisar, crear una tarea o añadir una etiqueta, entre otros. Los pasos se ejecutan en orden.
+7. Haz clic en **Guardar**.
+
+<Frame>
+  <img src="/images/configuracion/regla.jpg" alt="Editor de una regla con la frase que la resume, el evento, las condiciones y las acciones" />
+</Frame>
+
+Arriba del editor, **La regla en una frase** resume lo que hace. Léela antes de activarla.
+
+<Tip>
+  ¿No sabes por dónde empezar? Abre la **Galería de plantillas** y elige una regla lista para adaptar.
+</Tip>
+
+## Probarla antes de activarla
+
+Una regla nueva nace inactiva. Antes de activarla:
+
+- **Vista previa** te dice a cuántos expedientes afectaría hoy.
+- **Probar con un expediente** te dice si se ejecutaría en uno concreto, qué condiciones cumple y qué pasos haría.
+
+Las dos son simulaciones: no envían ningún correo ni cambian nada.
+
+Cuando esté lista, haz clic en **Activar**.
+
+## Si varias reglas coinciden
+
+En cada pestaña eliges qué pasa cuando un expediente cumple más de una regla:
+
+- **Ejecutar todas**: se ejecuta cada regla que cumpla sus condiciones.
+- **Solo la primera, en orden**: se ejecuta solo la primera que coincide. Arrastra las reglas para ordenarlas.
+
+Las reglas basadas en tiempo se revisan una vez al día y no tienen orden.
+
+## Ver qué hizo una regla
+
+En el menú de la regla, haz clic en **Historial**. Ves cada ejecución, en qué expediente y con qué resultado: **Ejecutada**, **Con fallos**, **No cumplió las condiciones** u **Omitida por orden**. Haz clic en **Ver los pasos** para ver el detalle.
+
+Para ver las ejecuciones de todas las reglas juntas, haz clic en **Historial de ejecuciones**, arriba de la lista.
+
+<Note>
+  Si una regla falla varias veces seguidas, se desactiva sola. Revisa su historial antes de reactivarla.
+</Note>

@@ -83,9 +83,13 @@
               "configuracion/equipos",
               "configuracion/usuarios",
               "configuracion/tipos-estados-numeracion",
+              "configuracion/campos-personalizados",
+              "configuracion/partes",
+              "configuracion/etiquetas",
               "configuracion/correo-y-buzones",
               "configuracion/plantillas",
               "configuracion/slas-y-plazos",
+              "configuracion/automatizaciones",
               "configuracion/calendario-laboral",
               "configuracion/importar"
             ]

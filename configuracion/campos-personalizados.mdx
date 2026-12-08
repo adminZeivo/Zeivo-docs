@@ -1,0 +1,43 @@
+---
+title: "Campos personalizados de los expedientes"
+description: "Añade los datos propios de cada tipo de expediente y ordénalos en paneles."
+---
+
+Los campos personalizados guardan lo que tu organización necesita de cada expediente y zeivo no trae de fábrica: un importe, una referencia del cliente, una fecha de vista. Se ordenan en paneles, y cada panel aparece en la ficha de los expedientes de su tipo.
+
+## Añadir un campo
+
+1. Ve a **Ajustes** y haz clic en **Campos personalizados**.
+2. Arriba, en **Editando los campos de**, elige el tipo de expediente.
+3. En el panel donde va el campo, haz clic en **Añadir campo**.
+4. Escribe el **Nombre** y elige el **Tipo**: texto, número, fecha, desplegable, valor monetario y otros. Un valor monetario pide también la **Moneda**.
+5. Si es un desplegable, escribe sus **Opciones**.
+6. Si quieres, añade un **Texto de ayuda**. Aparece debajo del campo en la ficha.
+7. Activa **Obligatorio** si no puede quedar vacío.
+8. Haz clic en **Crear campo**.
+
+<Frame>
+  <img src="/images/configuracion/campos.jpg" alt="Panel Nuevo campo con el nombre Importe reclamado, el tipo Valor monetario y la vista previa en el detalle" />
+</Frame>
+
+Arrastra los campos para ordenarlos dentro del panel.
+
+<Tip>
+  Un campo de tipo **Referencia externa** guarda la referencia que usa el cliente o el procurador. El buscador encuentra el expediente por ella.
+</Tip>
+
+## Crear un panel
+
+1. Haz clic en **Nuevo panel**.
+2. Escribe su nombre, como «Datos del juzgado».
+3. Haz clic en **Crear panel**.
+
+El panel aparece en la ficha de los expedientes del tipo, debajo de los paneles que ya hay. Qué tipos ve cada panel se elige en [Tipos de expediente](/configuracion/tipos-estados-numeracion).
+
+## Desactivar un campo
+
+Abre el campo y haz clic en **Desactivar**. Deja de aparecer en la ficha, pero los valores ya guardados se conservan.
+
+<Note>
+  Si cambias la moneda de un valor monetario, los importes guardados no se convierten: se muestran con la moneda nueva.
+</Note>
