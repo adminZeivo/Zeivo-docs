@@ -82,6 +82,7 @@
               "configuracion/empresa",
               "configuracion/equipos",
               "configuracion/usuarios",
+              "configuracion/plan-y-modulos",
               "configuracion/tipos-estados-numeracion",
               "configuracion/campos-personalizados",
               "configuracion/partes",
@@ -91,7 +92,8 @@
               "configuracion/slas-y-plazos",
               "configuracion/automatizaciones",
               "configuracion/calendario-laboral",
-              "configuracion/importar"
+              "configuracion/importar",
+              "configuracion/actividad-y-exportaciones"
             ]
           },
           {
