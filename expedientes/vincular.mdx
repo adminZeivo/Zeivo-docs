@@ -1,0 +1,47 @@
+---
+title: "Vincular expedientes"
+description: "Agrupa las instancias de un mismo procedimiento y relaciona expedientes entre sí."
+---
+
+Un pleito suele tener más de un expediente: la primera instancia, la apelación, la ejecución. En zeivo los agrupas en un **procedimiento**, y los ves juntos en la ficha de cualquiera de ellos.
+
+## Cómo se organiza un procedimiento
+
+- El **expediente principal** es el que no cuelga de ningún otro, normalmente la primera instancia.
+- Los **dependientes** (apelación, casación, ejecución, pieza) cuelgan del principal.
+- Un procedimiento tiene solo esos dos niveles: una casación cuelga del principal, no de la apelación.
+
+En la ficha, la tarjeta **Expedientes vinculados** muestra el procedimiento completo, con **Este expediente** marcado. Si alguno es de un equipo que no ves, aparece con su número y su estado, sin enlace.
+
+<Frame>
+  <img src="/images/expedientes/vinculados.jpg" alt="Tarjeta Expedientes vinculados con un expediente principal y su apelación" />
+</Frame>
+
+## Añadir un expediente al procedimiento
+
+En la ficha, haz clic en **+ Vincular** y elige una opción:
+
+- **Crear expediente dependiente**: abre el alta de un expediente nuevo dentro de este procedimiento. Solo desde el expediente principal.
+- **Vincular dependiente existente**: busca un expediente por número, autos, parte o NIF y lo suma como dependiente. Solo desde el expediente principal.
+- **Sumar a un procedimiento**: hace de este expediente un dependiente de otro principal. Solo si todavía no tiene dependientes.
+
+Si el expediente que eliges ya está en otro procedimiento, zeivo te pregunta si quieres moverlo. El cambio queda registrado en la actividad de los dos.
+
+<Note>
+  Al vincularse, el dependiente recibe los despachos del principal.
+</Note>
+
+## Relacionar expedientes
+
+Además del procedimiento, tu organización puede tener relaciones con nombre entre tipos de expediente, por ejemplo «Viene de». Cada una aparece en **+ Vincular** con dos opciones: crear un expediente nuevo o vincular uno existente. Las relaciones se configuran en **Ajustes › Tipos de expediente**.
+
+## Duplicar un expediente
+
+**+ Vincular › Duplicar** crea un expediente nuevo e independiente con los mismos paneles y campos personalizados. No queda vinculado al original.
+
+## Desvincular
+
+- **Un dependiente**: en su ficha, haz clic en **Desvincular expediente**. Desde el principal, usa el botón de desvincular de su fila.
+- **Una relación**: haz clic en el botón de desvincular de su fila.
+
+Los dos expedientes siguen existiendo. El dependiente conserva los despachos que recibió al vincularse.
