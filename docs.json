@@ -75,8 +75,15 @@
             "pages": [
               "trabajo-diario/generar-un-escrito",
               "trabajo-diario/escrito-en-lote",
+              "trabajo-diario/editar-un-escrito",
+              "trabajo-diario/subir-documentos",
               "trabajo-diario/tareas",
-              "trabajo-diario/buscar-y-crear-parte"
+              "trabajo-diario/carga-del-equipo",
+              "trabajo-diario/calendario",
+              "trabajo-diario/avisos",
+              "trabajo-diario/buscar-y-crear-parte",
+              "trabajo-diario/ficha-de-una-parte",
+              "trabajo-diario/despachos-y-letrados"
             ]
           },
           {
