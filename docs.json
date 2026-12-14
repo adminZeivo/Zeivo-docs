@@ -63,7 +63,11 @@
               "expedientes/la-ficha",
               "expedientes/partes",
               "expedientes/comunicaciones",
-              "expedientes/notificaciones-y-plazos"
+              "expedientes/notificaciones-y-plazos",
+              "expedientes/notas",
+              "expedientes/vincular",
+              "expedientes/actividad",
+              "expedientes/actualizar-en-lote"
             ]
           },
           {
