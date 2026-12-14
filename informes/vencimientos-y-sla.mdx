@@ -1,0 +1,59 @@
+---
+title: "Vencimientos y Cumplimiento de SLA"
+description: "Mira qué vence en los próximos días y quién lo tiene, y qué parte de los expedientes se cerró a tiempo."
+---
+
+## Vencimientos
+
+**Vencimientos** muestra los expedientes abiertos que tienen un Vencimiento o un SLA. Lo más urgente sale primero.
+
+<Frame>
+  <img src="/images/informes/vencimientos.jpg" alt="Informe Vencimientos con los totales, el gráfico por agente asignado y la tabla con la situación y el vencimiento de cada expediente" />
+</Frame>
+
+Al abrirlo desde la tarjeta:
+
+- El **Administrador**, el **Manager** y el **Team Leader** lo ven agrupado por **Agente asignado**.
+- Los demás ven solo sus expedientes.
+
+### Los totales
+
+- **Vencidos**: el Vencimiento o el SLA ya venció.
+- **Vencen hoy**.
+- **Próximos 3 días hábiles**.
+- **Sin asignar**: expedientes con plazo y sin agente.
+
+Un expediente cuenta en uno solo de los tres primeros totales: el más urgente. Haz clic en un total para ver solo esos expedientes.
+
+### La tabla
+
+- **Situación**: el plazo más urgente del expediente, contando también su próxima tarea. Puede ser **Vencido**, **Urgente**, **Próximo** o **En plazo**.
+- **Vencimiento** y **Falta (Vencimiento)**: la fecha del plazo y los días hábiles que quedan.
+- **SLA** y **Falta (SLA)**: la fecha límite del SLA y las horas que quedan.
+- **Próxima tarea**: la fecha de la próxima tarea abierta.
+
+En **Periodo** eliges qué plazos ver: **Todo lo que tiene plazo**, **Vencidos**, **Vencen hoy**, o los próximos 3, 7 o 30 días hábiles.
+
+<Note>
+  Con muchos expedientes, la tabla muestra primero lo vencido y lo que vence en 30 días hábiles. Con un filtro más se ven todos.
+</Note>
+
+## Cumplimiento de SLA
+
+**Cumplimiento de SLA** muestra qué parte de los expedientes cerrados se resolvió dentro de su SLA. Viene agrupado por **Equipo**.
+
+<Frame>
+  <img src="/images/informes/cumplimiento.jpg" alt="Informe Cumplimiento de SLA con 4 cerrados con SLA, 3 dentro de SLA (75 %) y 1 fuera, agrupado por equipo" />
+</Frame>
+
+- **Cerrados con SLA**: los expedientes cerrados que tenían un SLA.
+- **Dentro de SLA**: se cerraron antes del límite. Al lado ves el porcentaje.
+- **Fuera de SLA**: se cerraron después del límite.
+
+En la tabla ves la **Fecha de cierre**, el **Límite del SLA**, el resultado y los **Días hasta el cierre**.
+
+<Note>
+  Solo cuentan los expedientes que pasaron a un estado de cierre desde el 29/10/2026. Un expediente que se creó ya cerrado no cuenta.
+</Note>
+
+Los SLA se configuran en **Ajustes** › **SLAs y plazos**. Lo explica [SLAs y plazos](/configuracion/slas-y-plazos).
