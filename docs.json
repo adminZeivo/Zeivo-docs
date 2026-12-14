@@ -52,7 +52,9 @@
               "bandeja/crear-expediente",
               "bandeja/vincular-a-expediente",
               "bandeja/marcar-notificacion",
-              "bandeja/responder-y-escribir"
+              "bandeja/responder-y-escribir",
+              "bandeja/rellenar-con-ia",
+              "bandeja/no-entro-un-correo"
             ]
           },
           {
