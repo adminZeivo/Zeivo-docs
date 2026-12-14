@@ -80,6 +80,14 @@
             ]
           },
           {
+            "group": "Informes",
+            "pages": [
+              "informes/los-informes",
+              "informes/vencimientos-y-sla",
+              "informes/exportar"
+            ]
+          },
+          {
             "group": "Configuración",
             "pages": [
               "configuracion/puesta-en-marcha",
