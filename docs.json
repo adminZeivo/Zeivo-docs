@@ -70,7 +70,8 @@
               "expedientes/notas",
               "expedientes/vincular",
               "expedientes/actividad",
-              "expedientes/actualizar-en-lote"
+              "expedientes/actualizar-en-lote",
+              "expedientes/descargar-expediente"
             ]
           },
           {
@@ -86,7 +87,8 @@
               "trabajo-diario/avisos",
               "trabajo-diario/buscar-y-crear-parte",
               "trabajo-diario/ficha-de-una-parte",
-              "trabajo-diario/despachos-y-letrados"
+              "trabajo-diario/despachos-y-letrados",
+              "trabajo-diario/partes-en-lote"
             ]
           },
           {
